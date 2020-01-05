@@ -1,0 +1,2 @@
+Ove nedelje sam spojio 3 fajla u 1,taj fajl se zove draw.c
+Sledece nedelje planiram da ubacim teksture i poradim na kretanju strelice do mete.
