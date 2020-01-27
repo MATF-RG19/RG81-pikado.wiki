@@ -1,0 +1,12 @@
+Napravio sam kretanje strelice ka meti,dodao sam krugove na meti.
+Kretanje strelice ima luk.
+Izracunava se koordinata vrha strelice na meti i na osnovu toga se generise skor.
+Ispisuje se skor na ekranu.
+Mogu se ponavljati bacanja.
+Dodat indikator jacine.
+Strelica se pomera levo desno.
+Dodato osvetljenje.
+Pokusao sam da ubacim teksturu,ali iz nekog razloga se ne dodaje lepo.Taj deo koda je zakomentarisan.
+Napravljen makefile.
+Napravljen readme.
+Dodati komentari.
